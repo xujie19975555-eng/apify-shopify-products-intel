@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify Products, Pricing & Stock Output",
+  "description": "Normalized Shopify catalog records with price ranges, discount percentages, SKU stock counts, and per-store summary.",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "Shopify Products Dataset",
+      "description": "Dataset items containing normalized Shopify products or SKU variants.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Store Catalog Summary (JSON)",
+      "description": "Per-store and global pricing, discount, and stock-rate summary in Key-Value Store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

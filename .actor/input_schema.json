@@ -1,0 +1,72 @@
+{
+  "title": "Shopify Products, Pricing & Stock Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "storeUrls": {
+      "title": "Shopify Store or Collection URLs",
+      "type": "array",
+      "description": "Bare Shopify store domains (allbirds.com), full URLs (https://gymshark.com), or collection URLs (https://colourpop.com/collections/lips).",
+      "editor": "stringList",
+      "prefill": ["https://allbirds.com", "https://gymshark.com"],
+      "default": ["https://allbirds.com", "https://gymshark.com"]
+    },
+    "keywords": {
+      "title": "Title / Tag Keywords Filter",
+      "type": "array",
+      "description": "Optional keywords to match against product title, vendor, type, or tags.",
+      "editor": "stringList",
+      "default": []
+    },
+    "vendors": {
+      "title": "Vendors Filter",
+      "type": "array",
+      "description": "Optional vendor/brand names to keep (case-insensitive substring match).",
+      "editor": "stringList",
+      "default": []
+    },
+    "productTypes": {
+      "title": "Product Types Filter",
+      "type": "array",
+      "description": "Optional Shopify product_type categories to keep (case-insensitive substring match).",
+      "editor": "stringList",
+      "default": []
+    },
+    "inStockOnly": {
+      "title": "In-Stock Products Only",
+      "type": "boolean",
+      "description": "When true, skip products where every variant is out of stock.",
+      "default": false
+    },
+    "onSaleOnly": {
+      "title": "On-Sale / Discounted Only",
+      "type": "boolean",
+      "description": "When true, keep only products with compare_at_price > price.",
+      "default": false
+    },
+    "minPrice": {
+      "title": "Minimum Price",
+      "type": "number",
+      "description": "Optional minimum product price filter."
+    },
+    "maxPrice": {
+      "title": "Maximum Price",
+      "type": "number",
+      "description": "Optional maximum product price filter."
+    },
+    "maxProductsPerStore": {
+      "title": "Max Products Per Store",
+      "type": "integer",
+      "description": "Maximum number of matching records to export per store target (1-1000).",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50
+    },
+    "flattenVariants": {
+      "title": "Flatten Individual Variants as Rows",
+      "type": "boolean",
+      "description": "When true, outputs one row per SKU variant instead of one aggregated row per product.",
+      "default": false
+    }
+  }
+}

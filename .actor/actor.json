@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "apify-shopify-products-intel",
+  "title": "Shopify Products, Pricing & Stock Monitor",
+  "description": "Zero-proxy Shopify catalog scraper extracting live products, variants, SKUs, sale discounts, and real-time in-stock rates directly from public /products.json feeds.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
