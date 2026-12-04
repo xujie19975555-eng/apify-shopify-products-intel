@@ -1,5 +1,7 @@
 # Shopify Products, Pricing & Stock Monitor
 
+> **Run in the cloud (no setup):** [Try free on Apify Store](https://apify.com/reccen/apify-shopify-products-intel) — Apify's free `$5/month` tier covers ~2,400+ Shopify product records/month with zero proxy cost.
+
 Extract **live Shopify product catalogs, price bands, compare-at discounts, SKU inventory availability, and variant data** directly from public `/products.json` and `/collections/<handle>/products.json` endpoints—**zero browser overhead, zero residential proxies, zero CAPTCHAs**.
 
 Built for e-commerce price intelligence, DTC competitor monitoring, dropshipping research, SKU restock alerts, and AI shopping agents.
@@ -103,3 +105,10 @@ Connect directly via the **Apify REST API**, **Apify MCP Server**, **n8n**, **Ma
 - **Does this work on every Shopify site?** It works on public Shopify storefronts with standard `/products.json` and `/collections/<handle>/products.json` endpoints enabled (the vast majority of DTC Shopify stores).
 - **Can I get per-size / per-color SKU rows?** Yes—set `"flattenVariants": true` to emit one dataset row per individual variant with `variantId`, `sku`, `variantTitle`, and stock availability.
 - **Are collection URLs supported?** Yes—pass URLs such as `https://colourpop.com/collections/lips` to target a specific collection directly.
+
+## More Zero-Proxy B2B Data Actors
+
+- [App Store Reviews & Pain-Point Scraper](https://apify.com/reccen/apify-appstore-painpoint-intel) — 1-3★ iOS complaints, churn signals & competitor switches
+- [ATS Jobs & Hiring Intent API (Greenhouse, Lever & Ashby)](https://apify.com/reccen/apify-ats-jobs-intel) — Open roles, salary bands, tech stack & hiring velocity
+- [Shopify Products, Pricing & Stock Monitor](https://apify.com/reccen/apify-shopify-products-intel) — Live `/products.json` prices, discounts & SKU inventory rates
+- [Y Combinator Startups & B2B Leads Scraper](https://apify.com/reccen/apify-yc-startups-intel) — 6,400+ YC companies (through 2026 batches), lead scoring & email/ATS enrichment
