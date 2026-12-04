@@ -1,0 +1,13 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Shopify Catalog & Stock Run Summary",
+  "description": "Key-value store outputs including aggregated per-store pricing, discount, and stock-rate summaries.",
+  "collections": {
+    "summary": {
+      "title": "Shopify Store Summary",
+      "description": "Aggregated store product counts, discount percentages, and inventory availability rates in JSON format.",
+      "keyPrefix": "SUMMARY",
+      "contentTypes": ["application/json"]
+    }
+  }
+}
